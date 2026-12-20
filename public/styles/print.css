@@ -35,14 +35,37 @@
   .page {
     max-width: none;
     padding: 0;
-    gap: 8mm;
-    grid-template-columns: 50mm 1fr;
+    gap: 7mm;
+    grid-template-columns: 1fr;
     display: grid;
   }
 
   .sidebar {
     position: static;
-    gap: var(--space-3);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3mm 7mm;
+  }
+
+  .identity,
+  .contact-list {
+    grid-column: 1 / -1;
+  }
+
+  .identity {
+    flex-direction: row;
+    align-items: center;
+    gap: 5mm;
+  }
+
+  .photo-frame {
+    width: 22mm;
+    height: 22mm;
+  }
+
+  .sidebar-block + .sidebar-block {
+    border-top: 0;
+    padding-top: 0;
   }
 
   h1 {
@@ -85,8 +108,25 @@
     content: none;
   }
 
-  .photo-frame {
-    width: 28mm;
-    height: 28mm;
+  .main {
+    gap: 5mm;
+  }
+
+  .timeline-entry {
+    padding-bottom: 3mm;
+  }
+
+  .cert-list {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2mm;
+  }
+
+  .cert {
+    padding: 2.5mm;
+  }
+
+  .skills-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2mm 5mm;
   }
 }

@@ -2,7 +2,7 @@
 
 Live at **[resume.soricu.com](https://resume.soricu.com)**.
 
-A single-page, printable CV. Static HTML/CSS/JS (via Astro at build time
+A responsive, printable CV. Static HTML/CSS/JS (via Astro at build time
 only — zero client-side framework, zero third-party runtime dependencies).
 Works fully with JavaScript disabled; JS only adds the theme toggle and the
 print-button convenience.

@@ -1,44 +1,38 @@
 {
   "person": {
     "name": "Cristian Soricu",
-    "title": "DLP Functional Administrator",
+    "title": "Data Security & DLP Specialist | Security Automation",
     "location": "Bucharest, Romania",
     "locationTodo": "Public site intentionally shows city only. Full street address from the source CV is not published for privacy.",
     "email": "cristi@soricu.com",
     "emailSecondary": "soricucristi@gmail.com",
     "phone": "+40 728 473 122",
     "phoneWebVisible": false,
-    "phoneTodo": "Phone is omitted from the live HTML (not scrapeable) but is included in the pre-rendered PDF, since downloading it signals real interest. Decide if this should ever change.",
-    "instagram": {
-      "handle": "_soricu_",
-      "url": "https://www.instagram.com/_soricu_/"
-    },
-    "linkedin": {
-      "label": "Soricu Cristi",
-      "url": "https://www.linkedin.com/in/soricu-cristi-84ba481b1?utm_source=share_via&utm_content=profile&utm_medium=member_ios"
-    },
+    "phoneTodo": "Phone is omitted from the live HTML and included in the PDF.",
+    "instagram": { "handle": "_soricu_", "url": "https://www.instagram.com/_soricu_/" },
+    "linkedin": { "label": "Soricu Cristi", "url": "https://www.linkedin.com/in/soricu-cristi-84ba481b1?utm_source=share_via&utm_content=profile&utm_medium=member_ios" },
     "photo": "/img/profile_photo.jpeg",
     "photoAlt": "Portrait of Cristian Soricu"
   },
   "profile": {
-    "text": "Data Loss Prevention specialist with five years in security operations at Societe Generale. Three years as an L1 DLP Analyst taught me to read an alert and tell signal from noise; as a DLP Functional Administrator I now sit on the other side of that, owning policy configuration, rule logic, and the day-to-day health of the platform. Alongside that, I build my own things in Python and on the web — day to day that means working with APIs in Python and leaning on AI coding tools like Claude Code and GitHub Copilot, which is where most of my curiosity goes lately. Before security I worked live sound — where I learned to stay calm when something breaks in front of an audience."
+    "text": "Data Loss Prevention and Information Security specialist with enterprise experience at Société Générale since {start} and continuing to the present. Experience spans L1 DLP operations and functional administration of Symantec DLP. Skilled in alert triage and incident handling, policy and response rule management, translating business requirements into platform changes, UAT, change management, and collaboration with international technical teams and business stakeholders. Personal security automation and application security projects complement this enterprise experience."
   },
   "experience": [
-        {
+    {
       "role": "DLP Functional Administrator",
-      "org": "Societe Generale",
+      "org": "Société Générale",
       "start": "2021",
       "end": null,
       "current": true,
-      "description": "Own the functional side of the Data Loss Prevention platform: policy and rule configuration, detection tuning, and change management. Translate business and compliance requirements into working detection logic, and support the analyst team on escalations and false-positive reduction."
+      "description": "Functional administration of Symantec DLP: create and modify policies and response rules; manage notifications, exceptions, users, groups, and profiles; investigate and resolve functional incidents. Translate business requirements into changes and support UAT and change management. Maintain operational documentation and reporting, KPI dashboards, and performance monitoring; collaborate with international technical teams and business stakeholders."
     },
     {
       "role": "L1 DLP Analyst",
-      "org": "Societe Generale",
+      "org": "Société Générale",
       "start": "2018",
       "end": "2021",
       "current": false,
-      "description": "Triaged and investigated data loss prevention incidents as first-line response, qualifying alerts, escalating confirmed cases, and documenting outcomes. Worked to consistent SLAs in a follow-the-sun security operations team."
+      "description": "Monitored and triaged DLP alerts; conducted initial investigation and qualification, assessed false positives, and escalated relevant incidents. Documented incidents and worked to SLA requirements in an international security operations environment."
     },
     {
       "role": "Sound Technician",
@@ -46,7 +40,7 @@
       "start": "2018",
       "end": null,
       "current": true,
-      "description": "Freelance live sound work on weekends and event dates. Coordinate crews of 5–6 people per event, consistently meeting or exceeding the band's expectations."
+      "description": "Freelance live sound work on weekends and event dates."
     },
     {
       "role": "Sound Technician",
@@ -54,12 +48,31 @@
       "start": "2016",
       "end": "2020",
       "current": false,
-      "description": "Freelance live sound for events. Learned what it means to work with a crew toward a common goal in the live industry."
+      "description": "Freelance live sound for events."
     }
+  ],
+  "projects": [
+    {
+      "name": "Security Vulnerability Monitoring & Automation Tool",
+      "type": "Personal project · Python",
+      "url": "https://github.com/mister-nobody18/vuln_checker",
+      "description": "Developed a security monitoring tool that checks TLS and security headers, fingerprints technologies, detects exposed paths and outdated JavaScript libraries, and discovers network services and ports with Nmap. Enriches findings through the NVD CVE API and uses a local Ollama model for analysis and remediation recommendations. Supports scheduled scans and automated HTML email reports; an explicit allow-list limits scans to domains under my control. Focuses on detection and assessment."
+    },
+    {
+      "name": "Pass Keeper — Self-hosted Password Manager",
+      "type": "Completed personal project · PHP, MySQL",
+      "url": "https://github.com/mister-nobody18/pass-keeper",
+      "description": "Built a self-hosted, multi-user password manager with browser-based client-side cryptography and a zero-knowledge architecture. Implements Argon2id key derivation, HKDF, AES-256-GCM encrypted vault storage, recovery keys, optional TOTP, session management, and CSRF protection. Project documentation describes its security-focused design."
+    }
+  ],
+  "websites": [
+    { "label": "Personal website", "url": "https://www.soricu.com" },
+    { "label": "CV website", "url": "https://resume.soricu.com" },
+    { "label": "Vault website", "url": "https://vault.soricu.com" }
   ],
   "education": [
     {
-      "degree": "Engineer",
+      "degree": "Undergraduate studies (not completed)",
       "org": "Politehnica University of Bucharest",
       "field": "Faculty of Electronics, Telecommunications and Information Technology",
       "start": "2019",
@@ -77,45 +90,16 @@
   ],
   "skills": {
     "categories": [
-      {
-        "name": "Languages",
-        "items": ["Python","HTML", "CSS",  "JavaScript"]
-      },
-      {
-        "name": "Web",
-        "items": ["HTML", "CSS", "REST APIs"]
-      },
-      {
-        "name": "AI Tools",
-        "items": ["Claude Code", "GitHub Copilot"]
-      },
-      {
-        "name": "Tools",
-        "items": ["MS Office"]
-      },
-      {
-        "name": "Fundamentals",
-        "items": ["Object-Oriented Programming", "Data Structures & Algorithms"]
-      }
+      { "name": "Data Security & DLP", "items": ["Symantec DLP", "DLP Policy Management", "Response Rules", "Incident Investigation", "Exception Management", "Data Protection", "False Positive Analysis", "Change Management", "UAT"] },
+      { "name": "Security & Application Security", "items": ["Vulnerability Assessment", "Security Monitoring", "Security Headers", "TLS", "CVE Analysis", "Application Security Fundamentals", "Authentication & Authorization", "Cryptographic Concepts"] },
+      { "name": "Automation & Development", "items": ["Python", "REST APIs", "API Integration", "JavaScript", "HTML", "CSS", "Git & GitHub", "AI-assisted Development"] },
+      { "name": "Tools", "items": ["Nmap", "NVD CVE API", "Ollama", "Claude Code", "GitHub Copilot", "Microsoft Office"] }
     ]
   },
   "certificates": [
-    {
-      "name": "ITIL v4 Foundation",
-      "issuer": "PeopleCert",
-      "issued": "2025",
-      "description": "Core IT service management concepts and the ITIL 4 service value system — how demand, value, and continual improvement connect across a service lifecycle."
-    },
-    {
-      "name": "Network Essentials",
-      "issuer": "Cisco Networking Academy (NetAcad)",
-      "description": "Planning and installing a home or small-business wireless network and connecting it to the internet; verifying and troubleshooting network and internet connectivity."
-    },
-    {
-      "name": "Introduction to IoT",
-      "issuer": "Cisco Networking Academy (NetAcad)",
-      "description": "How digital transformation creates economic opportunity, and the security concerns to weigh when implementing IoT solutions."
-    }
+    { "name": "ITIL 4 Foundation", "issuer": "PeopleCert", "issued": "2025" },
+    { "name": "Network Essentials", "issuer": "Cisco Networking Academy" },
+    { "name": "Introduction to IoT", "issuer": "Cisco Networking Academy" }
   ],
   "languages": [
     { "name": "Romanian", "level": "Native" },

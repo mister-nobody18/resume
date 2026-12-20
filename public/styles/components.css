@@ -182,3 +182,78 @@ address.contact-list {
   font-size: var(--step-xs);
   margin: 0 0 var(--space-1);
 }
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-3) var(--space-4);
+}
+
+.skill-items {
+  display: block;
+  line-height: 1.5;
+}
+
+.skill-items li {
+  display: inline;
+}
+
+.skill-items li:not(:last-child)::after {
+  content: " · ";
+  color: var(--ink-muted);
+}
+
+.project-list {
+  display: grid;
+  gap: var(--space-3);
+}
+
+.project {
+  padding-bottom: var(--space-3);
+  border-bottom: 1px solid var(--pale);
+  break-inside: avoid;
+}
+
+.project:last-child {
+  padding-bottom: 0;
+  border-bottom: 0;
+}
+
+.project-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--space-1) var(--space-2);
+}
+
+.project-type {
+  color: var(--ink-muted);
+  font-size: var(--step-xs);
+}
+
+.project-description {
+  margin: var(--space-1) 0;
+}
+
+.project-link,
+.website-list {
+  font-size: var(--step-xs);
+}
+
+.project-link {
+  margin: 0;
+}
+
+.website-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-4);
+  margin: 0;
+  padding-left: 1.2em;
+}
+
+@media (max-width: 520px) {
+  .skills-grid {
+    grid-template-columns: 1fr;
+  }
+}
